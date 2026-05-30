@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geli – Del campo a tu mesa, con amor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <span class="nav-logo">Ge<span>li</span></span>
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#ubicacion">Dónde estamos</a></li>
+    <li><a href="#contacto" class="nav-cta">Pedir ahora</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleMobileMenu()" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-left">
+    <div class="hero-badge">100% natural · Pisco & Chincha</div>
+    <h1 class="hero-title">Del campo a<br>tu mesa, <em>con amor.</em></h1>
+    <p class="hero-subtitle">Huevos frescos, gallinas de calidad y fertilizante orgánico directo de nuestra granja familiar. Sin intermediarios.</p>
+    <div class="hero-actions">
+      <a href="#productos" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Ver productos
+      </a>
+      <!-- ✏️ EDITAR: Cambia el número de WhatsApp (51999999999 → tu número real) -->
+      <a href="https://wa.me/51956960380" target="_blank" class="btn-secondary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">5+</div>
+        <div class="hero-stat-label">Años de experiencia</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">50+</div>
+        <div class="hero-stat-label">Clientes felices</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">100%</div>
+        <div class="hero-stat-label">Confible</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-illustration">
+      <div class="hero-circle-bg"></div>
+      <!-- Hero Egg SVG Illustration -->
+      <div class="hero-egg-display">
+        <svg width="380" height="420" viewBox="0 0 380 420" xmlns="http://www.w3.org/2000/svg">
+          <!-- Basket -->
+          <ellipse cx="190" cy="340" rx="120" ry="30" fill="#C8A870" opacity="0.5"/>
+          <path d="M80 300 Q80 380 190 380 Q300 380 300 300 L290 250 Q240 270 190 270 Q140 270 90 250 Z" fill="#D2B48C" opacity="0.6"/>
+          <path d="M90 250 Q140 220 190 220 Q240 220 290 250" stroke="#A8855A" stroke-width="2" fill="none" opacity="0.5"/>
+          <!-- Straw lines in basket -->
+          <line x1="100" y1="280" x2="120" y2="360" stroke="#A8855A" stroke-width="1.5" opacity="0.3"/>
+          <line x1="155" y1="270" x2="160" y2="370" stroke="#A8855A" stroke-width="1.5" opacity="0.3"/>
+          <line x1="225" y1="270" x2="220" y2="370" stroke="#A8855A" stroke-width="1.5" opacity="0.3"/>
+          <line x1="270" y1="278" x2="255" y2="360" stroke="#A8855A" stroke-width="1.5" opacity="0.3"/>
+
+          <!-- Main eggs - group 1 -->
+          <g class="egg-float" style="transform-origin:190px 200px;">
+            <!-- Back eggs -->
+            <ellipse cx="140" cy="230" rx="36" ry="46" fill="#FDFBF7" stroke="#E8D5B8" stroke-width="1.5"/>
+            <ellipse cx="240" cy="228" rx="36" ry="46" fill="#F5F0E8" stroke="#E8D5B8" stroke-width="1.5"/>
+            <!-- Front center egg -->
+            <ellipse cx="190" cy="220" rx="40" ry="52" fill="#FDFBF7" stroke="#D2B48C" stroke-width="2"/>
+            <!-- Shadow inner -->
+            <ellipse cx="190" cy="230" rx="28" ry="36" fill="rgba(210,180,140,0.08)"/>
+            <!-- Highlight -->
+            <ellipse cx="178" cy="200" rx="10" ry="14" fill="white" opacity="0.6" transform="rotate(-15, 178, 200)"/>
+          </g>
+
+          <!-- Small accent eggs (top) -->
+          <ellipse cx="148" cy="182" rx="22" ry="28" fill="#F0E8D8" stroke="#D2B48C" stroke-width="1.5" style="animation: float 5s ease-in-out infinite; animation-delay:0.5s; transform-origin:148px 182px;"/>
+          <ellipse cx="232" cy="180" rx="22" ry="28" fill="#FAF5EE" stroke="#D2B48C" stroke-width="1.5" style="animation: float 5s ease-in-out infinite; animation-delay:1.2s; transform-origin:232px 180px;"/>
+
+          <!-- Leaves -->
+          <path d="M50 150 Q70 120 100 140 Q80 160 50 150Z" fill="#7A9B6A" opacity="0.6"/>
+          <path d="M310 145 Q330 115 355 138 Q335 158 310 145Z" fill="#7A9B6A" opacity="0.5"/>
+          <path d="M40 200 Q58 175 82 195 Q68 215 40 200Z" fill="#8BAA7A" opacity="0.4"/>
+        </svg>
+      </div>
+      <!-- Floating tags -->
+      <div class="floating-tag tag-top">
+        <span class="floating-tag-dot" style="background:#7A9B6A;"></span>
+        Cosecha diaria
+      </div>
+      <div class="floating-tag tag-mid">
+        <span class="floating-tag-dot" style="background:#D2B48C;"></span>
+        Sin hormonas
+      </div>
+      <div class="floating-tag tag-bot">
+        <span class="floating-tag-dot" style="background:#4A3F35;"></span>
+        Entrega en Pisco
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT BAND -->
+<div class="about-band" id="nosotros">
+  <div class="about-item reveal">
+    <div class="about-icon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+    </div>
+    <div>
+      <div class="about-item-title">Granja familiar</div>
+      <div class="about-item-text">Más de 5 años criando aves con dedicación y amor en los valles de Pisco y Chincha.</div>
+    </div>
+  </div>
+  <div class="about-item reveal reveal-delay-1">
+    <div class="about-icon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+    </div>
+    <div>
+      <div class="about-item-title">Frescura garantizada</div>
+      <div class="about-item-text">Recolección y entrega el mismo día. Del nidal a tu mesa en menos de 24 horas.</div>
+    </div>
+  </div>
+  <div class="about-item reveal reveal-delay-2">
+    <div class="about-icon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+    </div>
+    <div>
+      <div class="about-item-title">Con amor de Angélica</div>
+      <div class="about-item-text">Cada producto lleva el cuidado personal de nuestra fundadora. Calidad que se siente.</div>
+    </div>
+  </div>
+  <div class="about-item reveal reveal-delay-3">
+    <div class="about-icon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    </div>
+    <div>
+      <div class="about-item-title">100% orgánico</div>
+      <div class="about-item-text">Alimentación natural, sin antibióticos ni hormonas. Crianza ética y responsable.</div>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products" id="productos">
+  <div class="products-header">
+    <div class="reveal">
+      <div class="section-label">Lo que ofrecemos</div>
+      <h2 class="section-title">Nuestros<br>productos frescos</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <p style="font-size:0.88rem;font-weight:300;line-height:1.8;color:var(--earth-light);margin-bottom:1.2rem;">Todo directo de la granja. Pedidos al por mayor y menor, con entrega a domicilio en Pisco y Chincha.</p>
+      <div class="category-tabs">
+        <button class="tab active" onclick="filterProducts('todos', this)">Todos</button>
+        <button class="tab" onclick="filterProducts('huevos', this)">Huevos</button>
+        <button class="tab" onclick="filterProducts('gallinas', this)">Gallinas</button>
+        <button class="tab" onclick="filterProducts('fertilizante', this)">Guano / Fertilizante</button>
+      </div>
+    </div>
+  </div>
+  <div class="products-grid" id="productsGrid">
+    <!-- Cards generadas por JS -->
+  </div>
+</section>
+
+<!-- FRESHNESS / PROCESO -->
+<section class="freshness-section">
+  <div class="freshness-content">
+    <div class="freshness-text reveal">
+      <div class="section-label">Nuestro proceso</div>
+      <h2 class="section-title">De la granja<br>a tu puerta.</h2>
+      <div class="divider"></div>
+      <p>Seguimos un proceso simple y transparente para que cada producto que recibes sea tan fresco como si lo hubieras cosechado tú mismo.</p>
+      <!-- ✏️ EDITAR: Cambia el número de WhatsApp (51999999999 → tu número real) -->
+      <a href="https://wa.me/51956960380?text=Hola%20Geli%2C%20quiero%20hacer%20un%20pedido" target="_blank" class="btn-primary" style="width:fit-content;">
+        Pedir ahora →
+      </a>
+    </div>
+    <div class="timeline reveal reveal-delay-1">
+      <div class="timeline-item">
+        <div class="timeline-line-wrap">
+          <div class="timeline-dot"></div>
+          <div class="timeline-connector"></div>
+        </div>
+        <div class="timeline-body">
+          <div class="timeline-title">🌅 Madrugada — Recolección</div>
+          <div class="timeline-desc">Las aves ponen durante la noche. Recolectamos los huevos frescos cada mañana antes de las 6 am.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-line-wrap">
+          <div class="timeline-dot"></div>
+          <div class="timeline-connector"></div>
+        </div>
+        <div class="timeline-body">
+          <div class="timeline-title">🧹 Mañana — Selección y limpieza</div>
+          <div class="timeline-desc">Clasificamos por tamaño y calidad. Solo los mejores pasan al proceso de empaque artesanal.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-line-wrap">
+          <div class="timeline-dot"></div>
+          <div class="timeline-connector"></div>
+        </div>
+        <div class="timeline-body">
+          <div class="timeline-title">📦 Mediodía — Empaque</div>
+          <div class="timeline-desc">Empacamos con cuidado en cajas reciclables. Etiquetados con fecha de cosecha.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-line-wrap">
+          <div class="timeline-dot"></div>
+        </div>
+        <div class="timeline-body">
+          <div class="timeline-title">🚚 Tarde — Entrega</div>
+          <div class="timeline-desc">Despachamos pedidos a domicilio en Pisco y Chincha. Mismo día para pedidos antes del mediodía.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="ubicacion">
+  <div class="reveal">
+    <div class="section-label">¿Dónde estamos?</div>
+    <h2 class="section-title">Granja ubicada en<br>el corazón de Pisco.</h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">Puedes visitarnos directamente o solicitar entrega a domicilio en Pisco, Chincha y alrededores.</p>
+  </div>
+  <div class="location-grid">
+    <div class="map-container reveal">
+      <!-- ✏️ EDITAR: Reemplaza el src del iframe con las coordenadas exactas de tu granja -->
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-76.25,-14.1,-76.0,-13.65&layer=mapnik&marker=-13.8,-76.2"
+        allowfullscreen
+        loading="lazy"
+        title="Mapa de ubicación Geli">
+      </iframe>
+    </div>
+    <div class="location-cards reveal reveal-delay-1">
+      <div class="location-card">
+        <div class="location-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D2B48C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <!-- ✏️ EDITAR: Actualiza la dirección exacta de la granja -->
+          <div class="location-card-title">Granja principal — Pisco</div>
+          <div class="location-card-text">Carretera Pisco-Humay, Sector La Granja.<br>Visitas con cita previa. Lun–Sáb 7am–5pm.</div>
+        </div>
+      </div>
+      <div class="location-card">
+        <div class="location-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D2B48C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <!-- ✏️ EDITAR: Actualiza la ubicación del stand en Chincha -->
+          <div class="location-card-title">Punto de venta — Chincha</div>
+          <div class="location-card-text">Mercado Central de Chincha, Stand 42.<br>Lun–Sáb 6am–1pm.</div>
+        </div>
+      </div>
+      <div class="location-card">
+        <div class="location-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D2B48C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+        <div>
+          <div class="location-card-title">Entrega a domicilio</div>
+          <div class="location-card-text">Cobertura en Pisco, Paracas, San Clemente, Chincha Alta y alrededores. Pedido mínimo: 1 bandeja.</div>
+        </div>
+      </div>
+      <div class="location-card">
+        <div class="location-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D2B48C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.9-.9a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16z"/></svg>
+        </div>
+        <div>
+          <!-- ✏️ EDITAR: Cambia el número de teléfono -->
+          <div class="location-card-title">Línea directa</div>
+          <div class="location-card-text">WhatsApp y llamadas: +51 956 960 380<br>Respuesta rápida de Lun–Dom 6am–8pm.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contacto">
+  <div class="reveal">
+    <div class="section-label">¿Listo para pedir?</div>
+    <h2 class="section-title">Haz tu pedido<br><em style="font-family:'Playfair Display',serif;color:var(--sand-dark);">hoy mismo.</em></h2>
+    <div class="divider"></div>
+    <p class="section-subtitle" style="margin-bottom:2rem;">Atendemos pedidos al por mayor y menor. Restaurantes, bodegas y hogares son bienvenidos. Precios especiales para pedidos frecuentes.</p>
+    <!-- Quick order -->
+    <div class="quick-order" id="quickOrder"></div>
+    <div id="cartSummary" style="margin-top:1rem;padding:1rem;background:var(--sand-light);border-radius:12px;font-size:0.82rem;display:none;">
+      <strong>Tu selección:</strong> <span id="cartText"></span>
+    </div>
+  </div>
+  <div class="contact-form-wrap reveal reveal-delay-1">
+    <div class="form-title">Cotiza tu pedido</div>
+    <p class="form-subtitle">Te respondemos por WhatsApp en menos de 1 hora.</p>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Tu nombre</label>
+        <input type="text" placeholder="Ej. Juan Pérez" id="formName">
+      </div>
+      <div class="form-group">
+        <label>WhatsApp / Teléfono</label>
+        <input type="tel" placeholder="+51 956 960 380" id="formPhone">
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Distrito de entrega</label>
+      <select id="formDistrict">
+        <option value="">Selecciona tu distrito…</option>
+        <option>Pisco</option>
+        <option>Paracas</option>
+        <option>San Clemente</option>
+        <option>Chincha Alta</option>
+        <option>Sunampe</option>
+        <option>El Carmen</option>
+        <option>Otro (especificar en notas)</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Producto y cantidad</label>
+      <select id="formProduct">
+        <option value="">¿Qué necesitas?</option>
+        <option>Huevos rosados – bandeja 30 unid.</option>
+        <option>Huevos blancos – bandeja 30 unid.</option>
+        <option>Huevos de campo – media bandeja</option>
+        <option>Gallinas de postura (por unidad)</option>
+        <option>Pollos de engorde</option>
+        <option>Guano orgánico (saco 50kg)</option>
+        <option>Paquete mixto (personalizado)</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Notas adicionales</label>
+      <textarea placeholder="Horario de entrega preferido, cantidad exacta, frecuencia (semanal/quincenal)…" id="formNotes"></textarea>
+    </div>
+    <!-- ✏️ EDITAR: El número de WhatsApp también se cambia en main.js (busca 51999999999) -->
+    <a href="#" class="whatsapp-btn" id="whatsappSendBtn" onclick="sendWhatsApp(event)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+      Enviar pedido por WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="nav-logo">Ge<span>li</span></span>
+      <p>Granja familiar con más de 5 años de experiencia. Huevos frescos, gallinas de calidad y guano orgánico directo de nuestro campo en Pisco y Chincha, Perú.</p>
+      <div class="social-links">
+        <!-- ✏️ EDITAR: Reemplaza los href="#" con tus links reales de redes sociales -->
+        <a href="#" class="social-link" title="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="social-link" title="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <!-- ✏️ EDITAR: Cambia el número de WhatsApp -->
+        <a href="https://wa.me/51956960380" class="social-link" title="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5 -.669 -.51 -.173 -.008 -.371 -.01 -.57 -.01 -.198 0 -.52 .074 -.792 .372 -.272 .297 -1.04 1.016 -1.04 2.479 0 1.462 1.065 2.875 １.２１３ ３．０７４ .１４９ .１９８ ２．０９６ ３．２ ５．０７７ ４．４８７ .７０９ .３０６ １．２６２ .４８９ １．６９４ .６２５ .７１２ .２２７ １．３６ .１９５ １．８７１ .１１８ .５７１ -.０８５ １．７５８ -.７１９ ２．００６ -１．４１３ .２４８ -.６９４ .２４８ -１．２８９ .１７３ -１．４１３ -.０７４ -.１２４ -.２７２ -.１９８ -.５７ -.３４７m-５．４２１ ７．４０３h-．００４a９．８７ ９．８７ ０ ０ １-５．０３１-１．３７８l-．３６１-．２１４-３．７４１ .９８２ .９９８ -３．６４８ -．２３５ -．３７４a９．８６ ９．８６ ０ ０ １-１．５１ -５．２６c .００₁ -５．４５ ₄．₄₃₆ -₉．₈₈₄ ₉．₈₈₈ -₉．₈₈₄ ₂．₆₄ ₀ ₅．₁₂₂ ₁．₀₃ ₆．₉₈₈ ₂．₈玖捌a玖．捌₂伍 玖／捌₂伍 ₀ ᵗ⁰¹⁷⁴⁸h ᵗ⁰¹⁷⁴⁸c⁶·⁵⁵⁴ ᵗ⁰¹⁷⁴⁸¹¹·ͺͻ³⁻¹¹·ͺͻ³a¹¹·ͺͻ³⁻¹¹·ͺͻ³m⁸·٤١³⁻¹٨·٢٩٧A₁₁·٨١٥ ᵗ⁰¹⁷⁴⁸₁₁·٨١٥ ᵗ⁰¹⁷⁴⁸₀ ᵗ⁰¹⁷⁴⁸C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·₀ᵜ₀C₁₂·_ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁₂ · ZERO C₁² · ZERO
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Productos</div>
+      <ul class="footer-links">
+        <li><a href="#productos">Huevos rosados</a></li>
+        <li><a href="#productos">Huevos blancos</a></li>
+        <li><a href="#productos">Huevos de campo</a></li>
+        <li><a href="#productos">Gallinas de postura</a></li>
+        <li><a href="#productos">Pollos de engorde</a></li>
+        <li><a href="#productos">Guano orgánico</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contacto</div>
+      <ul class="footer-links">
+        <!-- ✏️ EDITAR: Cambia número y dirección -->
+        <li><a href="https://wa.me/51956960380">WhatsApp: +51 956 960 380</a></li>
+        <li><a href="#">Pisco, Ica – Perú</a></li>
+        <li><a href="#">Lun–Dom 6am–8pm</a></li>
+        <li><a href="#ubicacion">Cómo llegar</a></li>
+        <li><a href="#contacto">Pedidos mayoristas</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- ✏️ EDITAR: Cambia el año y nombre si deseas -->
+  <div class="footer-bottom">
+    <span>© 2025 Geli – Granja familiar. Pisco, Ica, Perú.</span>
+    <span>Hecho con ♥ para Angélica</span>
+  </div>
+</footer>
+
+<!-- YEMITA MASCOT -->
+<div id="yemita-wrap">
+  <div id="yemita-bubble"></div>
+  <svg id="yemita-svg" width="72" height="88" viewBox="0 0 72 88" onclick="yemitaClick()" title="Yemita, tu asistente">
+    <!-- Egg body -->
+    <ellipse cx="36" cy="50" rx="28" ry="34" fill="#FDFBF7" stroke="#D2B48C" stroke-width="2"/>
+    <!-- Blush -->
+    <ellipse cx="22" cy="57" rx="6" ry="4" fill="#F4A0A0" opacity="0.45"/>
+    <ellipse cx="50" cy="57" rx="6" ry="4" fill="#F4A0A0" opacity="0.45"/>
+    <!-- Eyes group (for animation) -->
+    <g id="yemita-eyes">
+      <circle cx="28" cy="46" r="5" fill="#4A3F35"/>
+      <circle cx="44" cy="46" r="5" fill="#4A3F35"/>
+      <circle cx="30" cy="44.5" r="1.5" fill="white"/>
+      <circle cx="46" cy="44.5" r="1.5" fill="white"/>
+    </g>
+    <!-- Mouth -->
+    <path d="M30 58 Q36 64 42 58" stroke="#4A3F35" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <!-- Little hat/crown -->
+    <ellipse cx="36" cy="17" rx="18" ry="6" fill="#D2B48C"/>
+    <rect x="24" y="6" width="24" height="14" rx="5" fill="#C8A870"/>
+    <ellipse cx="36" cy="6" rx="12" ry="4" fill="#D2B48C"/>
+    <!-- Tiny legs -->
+    <ellipse cx="28" cy="83" rx="7" ry="4" fill="#E8D5B8"/>
+    <ellipse cx="44" cy="83" rx="7" ry="4" fill="#E8D5B8"/>
+  </svg>
+</div>
+
+<!-- CART FLOAT -->
+<div id="cart-float" onclick="scrollToContact()">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+  Ver pedido
+  <div id="cart-count">0</div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
